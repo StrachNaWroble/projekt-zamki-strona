@@ -44,3 +44,16 @@ python3 scripts/deploy.py
   ```bash
   python3 scripts/deploy.py --dry-run
   ```
+
+## 3. Uruchomienie Lokalne
+Przeglądarki blokują wczytywanie plików JSON (jak `castles.json`) bezpośrednio z dysku (protokół `file://`). Aby przetestować stronę na swoim komputerze, musisz uruchomić prosty serwer lokalny.
+
+1. Otwórz terminal w katalogu `public_html`:
+   ```bash
+   cd public_html
+   ```
+2. Uruchom serwer Pythona:
+   ```bash
+   python3 -m http.server
+   ```
+3. Otwórz w przeglądarce adres: [http://localhost:8000](http://localhost:8000)

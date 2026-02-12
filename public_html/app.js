@@ -39,9 +39,57 @@ async function initApp() {
 }
 
 // Navigation Logic
+function goBack() {
+    // 1. If in Detail View, go back to Region (or Country if no region)
+    const detailSection = document.getElementById('castle-detail-section');
+    if (detailSection.style.display !== 'none') {
+        exitDetailView();
+        return;
+    }
+
+    // 2. If in map/list view, go up one level
+    if (currentFilter.region) {
+        // Region -> Country
+        selectCountry(currentFilter.country);
+    } else if (currentFilter.country) {
+        // Country -> Continent (Root)
+        renderRoot();
+    }
+}
+
+function exitDetailView() {
+    document.getElementById('map-section').style.display = 'grid';
+    document.getElementById('castle-detail-section').style.display = 'none';
+    document.querySelector('.controls-bar').style.display = 'flex';
+    document.getElementById('breadcrumbs').style.display = 'block';
+
+    // Restore the correct view
+    if (currentFilter.region) {
+        selectRegion(currentFilter.region);
+    } else if (currentFilter.country) {
+        selectCountry(currentFilter.country);
+    } else {
+        renderRoot();
+    }
+}
+
+function updateBackButton() {
+    const btn = document.getElementById('main-back-btn');
+    if (!btn) return;
+
+    // Show button if we are NOT at root (country selected) OR if in detail view (handled by its own button usually, but maybe unify?)
+    // The detail view has its own button, so this is mainly for the list view.
+    if (currentFilter.country) {
+        btn.style.display = 'inline-block';
+    } else {
+        btn.style.display = 'none';
+    }
+}
+
 function renderRoot() {
     currentFilter = { continent: 'Europa', country: null, region: null };
     updateBreadcrumbs();
+    updateBackButton();
 
     // Get unique countries
     const countries = [...new Set(allCastles.map(c => c.country))];
@@ -57,6 +105,7 @@ function selectCountry(country) {
     currentFilter.country = country;
     currentFilter.region = null;
     updateBreadcrumbs();
+    updateBackButton();
 
     // Get unique regions for country
     const regions = [...new Set(allCastles.filter(c => c.country === country).map(c => c.region))];
@@ -74,6 +123,7 @@ function selectCountry(country) {
 function selectRegion(region) {
     currentFilter.region = region;
     updateBreadcrumbs();
+    updateBackButton();
 
     const regionCastles = allCastles.filter(c =>
         c.country === currentFilter.country &&

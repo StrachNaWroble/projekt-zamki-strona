@@ -64,6 +64,10 @@
 
             <!-- Filter/Search Bar (Optional future) -->
             <div class="controls-bar">
+                <button id="main-back-btn" class="btn-icon" onclick="goBack()"
+                    style="display: none; margin-right: 15px; font-size: 1.5rem;">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
                 <h2 id="current-view-title">Wszystkie Zamki</h2>
                 <div class="stats-badge" id="castles-count">0 obiektów</div>
             </div>
@@ -84,8 +88,8 @@
 
         <!-- Castle Detail Section (Hidden by default) -->
         <section id="castle-detail-section" class="container" style="display: none; padding-top: 20px;">
-            <button class="btn btn-secondary" onclick="renderRoot()" style="margin-bottom: 20px;">
-                <i class="fa-solid fa-arrow-left"></i> Powrót do mapy
+            <button class="btn btn-secondary" onclick="goBack()" style="margin-bottom: 20px;">
+                <i class="fa-solid fa-arrow-left"></i> Powrót
             </button>
 
             <div class="card detail-card">
