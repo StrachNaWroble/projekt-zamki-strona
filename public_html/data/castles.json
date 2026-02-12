@@ -1,0 +1,563 @@
+[
+  {
+    "id": "c_0",
+    "name": "Zamek w Bełżycach",
+    "city": "Bełżyce",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.176944444444445,
+      "lng": 22.2825,
+      "raw": "51°10′37″N 22°16′57″E"
+    },
+    "description": "",
+    "status": "zachowany przebudowany",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Be%C5%82%C5%BCycach",
+    "images": []
+  },
+  {
+    "id": "c_1",
+    "name": "Zamek w Białej Podlaskiej",
+    "city": "Biała Podlaska",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 52.03111111111111,
+      "lng": 23.11416666666667,
+      "raw": "52°01′52″N 23°06′51″E"
+    },
+    "description": "",
+    "status": "zachowany",
+    "link": "https://pl.wikipedia.org/wiki/Zesp%C3%B3%C5%82_pa%C5%82acowo-parkowy_Radziwi%C5%82%C5%82%C3%B3w_w_Bia%C5%82ej_Podlaskiej",
+    "images": []
+  },
+  {
+    "id": "c_2",
+    "name": "Zamek Chełm-Bieławin",
+    "city": "Chełm",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.155722222222224,
+      "lng": 23.474749999999997,
+      "raw": "51°09′20,6″N 23°28′29,1″E"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_w_Bie%C5%82awinie",
+    "images": []
+  },
+  {
+    "id": "c_3",
+    "name": "Zamek w Bochotnicy",
+    "city": "Bochotnica",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.33916666666667,
+      "lng": 21.98777777777778,
+      "raw": "51°20′21″N 21°59′16″E"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Bochotnicy",
+    "images": []
+  },
+  {
+    "id": "c_4",
+    "name": "Ruiny zamku w Bychawie",
+    "city": "Bychawa",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 0,
+      "lng": 0,
+      "raw": "51°1.4293332'N 22°31.4336664'E"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://zamkomania.pl/bychawa.php",
+    "images": []
+  },
+  {
+    "id": "c_5",
+    "name": "Zamek Strzyżewicki",
+    "city": "Bystrzyca Nowa",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.108333333333334,
+      "lng": 22.4625,
+      "raw": "51°06′30″ N 22°27′45″ E"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_Strzy%C5%BCewicki",
+    "images": []
+  },
+  {
+    "id": "c_6",
+    "name": "Zamek w Chełmie",
+    "city": "Chełm",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 0,
+      "lng": 0,
+      "raw": ""
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "-",
+    "images": []
+  },
+  {
+    "id": "c_7",
+    "name": "Zamek w Czemiernikach",
+    "city": "Czemierniki",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.675979999999996,
+      "lng": 22.64207,
+      "raw": "51°40′33,528″N 22°38′31,452″E"
+    },
+    "description": "",
+    "status": "zachowany przebudowany",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Czemiernikach",
+    "images": []
+  },
+  {
+    "id": "c_8",
+    "name": "Pałac w Dąbrowicy",
+    "city": "Dąbrowica",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.2705,
+      "lng": 22.4542,
+      "raw": "50°53′47″N 15°48′26″E"
+    },
+    "description": "",
+    "status": "zachowany przebudowany",
+    "link": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_D%C4%85browicy",
+    "images": []
+  },
+  {
+    "id": "c_9",
+    "name": "Pałac Suchodolskich w Dorohusku",
+    "city": "Dorohusk",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.16528809358944,
+      "lng": 23.80494609761172,
+      "raw": "51.16528809358944, 23.80494609761172"
+    },
+    "description": "",
+    "status": "zachowany przebudowany",
+    "link": "-",
+    "images": []
+  },
+  {
+    "id": "c_10",
+    "name": "Zamek w Janowcu nad Wisłą",
+    "city": "Janowiec",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.32166666666667,
+      "lng": 21.905277777777776,
+      "raw": "51°19′18″ N 21°54′19″ E"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Janowcu",
+    "images": []
+  },
+  {
+    "id": "c_11",
+    "name": "Zamek w Kazimierzu Dolnym",
+    "city": "Kazimierz Dolny",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.323055555555555,
+      "lng": 21.938333333333333,
+      "raw": "51°19′23″ N 21°56′18″ E"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Kazimierzu_Dolnym",
+    "images": []
+  },
+  {
+    "id": "c_12",
+    "name": "Wieża w Kazimierzu Dolnym",
+    "city": "Kazimierz Dolny",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.32545334356247,
+      "lng": 21.958180097761993,
+      "raw": "51.32545334356247, 21.958180097761993"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "-",
+    "images": []
+  },
+  {
+    "id": "c_13",
+    "name": "Pałac w Kocku",
+    "city": "Kock",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.63622222222222,
+      "lng": 22.444861111111113,
+      "raw": "51°38′10,4″N 22°26′41,5″E"
+    },
+    "description": "",
+    "status": "zachowany",
+    "link": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Kocku",
+    "images": []
+  },
+  {
+    "id": "c_14",
+    "name": "Zamek Sapiehów w Kodniu",
+    "city": "Kodeń",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.9117045061409,
+      "lng": 23.611021054027052,
+      "raw": "51.9117045061409, 23.611021054027052"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "koden.com.pl",
+    "images": []
+  },
+  {
+    "id": "c_15",
+    "name": "Pałac Leszczyńskich w Krasnobrodzie",
+    "city": "Krasnobród",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.549925793772346,
+      "lng": 23.196531118320895,
+      "raw": "50.549925793772346, 23.196531118320895"
+    },
+    "description": "",
+    "status": "zachowany przebudowany",
+    "link": "https://it-krasnobrod.pl/atrakcje/palac-leszczynskich/",
+    "images": []
+  },
+  {
+    "id": "c_16",
+    "name": "Zamek w Krupem",
+    "city": "Krupem",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.02857091278975,
+      "lng": 23.22103752649104,
+      "raw": "51.02857091278975, 23.22103752649104"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Krupem",
+    "images": []
+  },
+  {
+    "id": "c_17",
+    "name": "Ruiny zamku w Kryłowie",
+    "city": "Kryłów",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.6800600401721,
+      "lng": 24.06197622647422,
+      "raw": "50.6800600401721, 24.06197622647422"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Kry%C5%82owie",
+    "images": []
+  },
+  {
+    "id": "c_18",
+    "name": "Pałac Sanguszków w Lubartowie",
+    "city": "Lubartów",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.465697733680386,
+      "lng": 22.610021262783633,
+      "raw": "51.465697733680386, 22.610021262783633"
+    },
+    "description": "",
+    "status": "zachowany przebudowany",
+    "link": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Sanguszk%C3%B3w_w_Lubartowie",
+    "images": []
+  },
+  {
+    "id": "c_19",
+    "name": "Zamek Lubelski w Lublinie",
+    "city": "Lublin",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.250706824653264,
+      "lng": 22.57177989770091,
+      "raw": "51.250706824653264, 22.57177989770091"
+    },
+    "description": "",
+    "status": "zachowany",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Lublinie",
+    "images": []
+  },
+  {
+    "id": "c_20",
+    "name": "Ruiny zamku w Łaszczowie",
+    "city": "Łaszczów",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.532978877159636,
+      "lng": 23.718239586459717,
+      "raw": "50.532978877159636, 23.718239586459717"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_Szeptyckich_w_%C5%81aszczowie",
+    "images": []
+  },
+  {
+    "id": "c_21",
+    "name": "Pałac Lubomirskich w Opolu Lubelskim",
+    "city": "Opole Lubelskie",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.14832723513225,
+      "lng": 21.950529893454224,
+      "raw": "51.14832723513225, 21.950529893454224"
+    },
+    "description": "",
+    "status": "zachowany przebudowany",
+    "link": "https://pl.wikipedia.org/wiki/Pa%C5%82ac_w_Opolu_Lubelskim",
+    "images": []
+  },
+  {
+    "id": "c_22",
+    "name": "Ruiny zamku w Orłowie Murowanym",
+    "city": "Orłów Murowany Kolonia",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.903046335868126,
+      "lng": 23.227318524052517,
+      "raw": "50.903046335868126, 23.227318524052517"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "-",
+    "images": []
+  },
+  {
+    "id": "c_23",
+    "name": "Zamek w Rachaniach",
+    "city": "Rachanie",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.537698080020945,
+      "lng": 23.538454839995165,
+      "raw": "50.537698080020945, 23.538454839995165"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "-",
+    "images": []
+  },
+  {
+    "id": "c_24",
+    "name": "Zamek w Sielcu",
+    "city": "Sielec",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.0427210894173,
+      "lng": 23.524111229166746,
+      "raw": "51.0427210894173, 23.524111229166746"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Sielcu",
+    "images": []
+  },
+  {
+    "id": "c_25",
+    "name": "Wieża mieszkalna w Stołpiu",
+    "city": "Stołpie",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.16795521214298,
+      "lng": 23.348234255368485,
+      "raw": "51.16795521214298, 23.348234255368485"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_w_Sto%C5%82piu",
+    "images": []
+  },
+  {
+    "id": "c_26",
+    "name": "Ruiny zamku w Szczebrzeszynie",
+    "city": "Szczebrzeszyn",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.69186111111111,
+      "lng": 22.975277777777777,
+      "raw": "50°41′30,7″N 22°58′31,0″E"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Szczebrzeszynie",
+    "images": []
+  },
+  {
+    "id": "c_27",
+    "name": "Ruiny zamku w Uchaniach",
+    "city": "Uchanie",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.9040615159328,
+      "lng": 23.640383658495644,
+      "raw": "50.9040615159328, 23.640383658495644"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "-",
+    "images": []
+  },
+  {
+    "id": "c_28",
+    "name": "Ruiny zamku w Wąwolnicy",
+    "city": "Wąwolnica",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.297444444444444,
+      "lng": 22.144777777777776,
+      "raw": "51°17′50,8″N 22°08′41,2″E"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_W%C4%85wolnicy",
+    "images": []
+  },
+  {
+    "id": "c_29",
+    "name": "Wieża obronna w Wojciechowie",
+    "city": "Wojciechów",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.23659883721507,
+      "lng": 22.243613677574118,
+      "raw": "51.23659883721507, 22.243613677574118"
+    },
+    "description": "",
+    "status": "zachowany",
+    "link": "https://pl.wikipedia.org/wiki/Wie%C5%BCa_Aria%C5%84ska_w_Wojciechowie",
+    "images": []
+  },
+  {
+    "id": "c_30",
+    "name": "Ruiny zamku w Wożuczynie",
+    "city": "Wożuczyn",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 50.56667579625687,
+      "lng": 23.566256220411805,
+      "raw": "50.56667579625687, 23.566256220411805"
+    },
+    "description": "",
+    "status": "pozostałości",
+    "link": "-",
+    "images": []
+  },
+  {
+    "id": "c_31",
+    "name": "Ruiny zamku na Wysokiej Górce w Hrubieszowie",
+    "city": "Wysoka Górka",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 0,
+      "lng": 0,
+      "raw": "50°48.2491668'N 23°53.2461666'E"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "https://pl.wikipedia.org/wiki/Zamek_w_Hrubieszowie",
+    "images": []
+  },
+  {
+    "id": "c_32",
+    "name": "Ruiny zamku w Zawieprzycach",
+    "city": "Zawieprzyce",
+    "region": "lubelskie",
+    "country": "Polska",
+    "continent": "Europa",
+    "location": {
+      "lat": 51.3567827690531,
+      "lng": 22.758413356686326,
+      "raw": "51.3567827690531, 22.758413356686326"
+    },
+    "description": "",
+    "status": "ruina",
+    "link": "-",
+    "images": []
+  }
+]

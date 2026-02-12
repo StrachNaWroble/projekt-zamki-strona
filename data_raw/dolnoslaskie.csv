@@ -1,0 +1,156 @@
+lp;nazwa;miasto;województwo;kraj;komentarz;adres;współrzędne;strona internetowa;aktualny stan;czy hotel?;bilety/zwiedzanie;rok budowy;ocena
+1;Zamek Książ;Wałbrzych;dolnośląskie;Polska;Największy zamek na Dolnym Śląsku, perła regionu. W Twoim pliku jako Wałbrzych.;ul. Piastów Śląskich 1, 58-306 Wałbrzych;50.8423° N, 16.2923° E;https://www.ksiaz.walbrzych.pl/;Bardzo dobry;Tak;Biletowane;1288;5
+2;Zamek Czocha;Leśna;dolnośląskie;Polska;Twierdza graniczna, polski Hogwart. Występuje w Twoim pliku.;Sucha, 59-820 Leśna;51.0317° N, 15.3039° E;https://zamekczocha.com/;Bardzo dobry;Tak;Biletowane;1241;5
+3;Zamek Bolków;Bolków;dolnośląskie;Polska;Warownia z wieżą dziobową. Występuje w Twoim pliku.;Zamkowa 1, 59-420 Bolków;50.9222° N, 16.0975° E;https://zamek-bolkow.info.pl/;Trwała ruina;Nie;Biletowane;1277;4
+4;Zamek Grodno;Zagórze Śląskie;dolnośląskie;Polska;Zamek na szczycie góry Choina. Występuje w Twoim pliku.;Zamkowa, 58-321 Zagórze Śląskie;50.7511° N, 16.4089° E;https://zamekgrodno.pl/;Częściowa ruina zagospodarowana;Tak;Biletowane;1300;4
+5;Zamek Chojnik;Jelenia Góra;dolnośląskie;Polska;Ruiny w Karkonoszach (Sobieszów). Występuje w Twoim pliku.;58-570 Jelenia Góra;50.8336° N, 15.6444° E;http://www.chojnik.pl/;Trwała ruina;Tak (schronisko);Biletowane;1353;4
+6;Zamek Kliczków;Osiecznica;dolnośląskie;Polska;Luksusowy hotel, cmentarz koni. Występuje w Twoim pliku jako Kliczków.;Kliczków 8, 59-724 Osiecznica;51.3361° N, 15.4336° E;https://kliczkow.com.pl/;Bardzo dobry;Tak;Biletowane;1297;5
+7;Zamek Grodziec;Zagrodno;dolnośląskie;Polska;Zamek na wulkanie. Występuje w Twoim pliku.;Grodziec 111, 59-516 Zagrodno;51.1764° N, 15.7603° E;http://grodziec.net/;Dobry;Tak;Biletowane;1155;5
+8;Zamek w Oleśnicy;Oleśnica;dolnośląskie;Polska;Renesansowa rezydencja książąt. Występuje w Twoim pliku.;Zamkowa 4, 56-400 Oleśnica;51.2106° N, 17.3853° E;https://zamek-olesnica.pl/;Bardzo dobry;Nie;Biletowane;1292;4
+9;Zamek Topacz;Ślęza;dolnośląskie;Polska;Zamek z muzeum motoryzacji. Występuje w Twoim pliku jako Ślęza.;Główna 12, 55-040 Ślęza;51.0264° N, 16.9839° E;https://www.zamektopacz.pl/;Bardzo dobry;Tak;Biletowane;XIV w.;5
+10;Zamek Wojnowice;Wojnowice;dolnośląskie;Polska;Zamek na wodzie. Występuje w Twoim pliku.;Zamkowa 2, 55-330 Wojnowice;51.1572° N, 16.7925° E;http://zamekwojnowice.com.pl/;Bardzo dobry;Tak;Biletowane;1513;4
+11;Zamek Leśnica;Wrocław;dolnośląskie;Polska;Centrum Kultury Zamek. W Twoim pliku jako Wrocław (Leśnica).;plac Świętojański 1, 54-076 Wrocław;51.1469° N, 16.8711° E;https://zamek.wroclaw.pl/;Bardzo dobry;Nie;Wstęp wolny (park);1132;4
+12;Zamek Świny;Bolków;dolnośląskie;Polska;Ruiny niedaleko Bolkowa. Występuje w Twoim pliku.;Świny, 59-420 Bolków;50.9333° N, 16.1139° E;https://zamekswiny.pl/;Ruina w odbudowie;Nie;Biletowane;1108;3
+13;Zamek Cisy;Stare Bogaczowice;dolnośląskie;Polska;Ukryte w lesie ruiny. Występuje w Twoim pliku jako Cisy.;Stare Bogaczowice;50.8494° N, 16.2308° E;brak;Ruina;Nie;Wstęp wolny;1240;4
+14;Zamek Wleń (Lenno);Wleń;dolnośląskie;Polska;Najstarszy zamek na Śląsku. Występuje w Twoim pliku.;Łupki 46, 59-610 Wleń;51.0175° N, 15.6669° E;https://zameklenno.pl/;Trwała ruina;Nie;Biletowane;1160;4
+15;Zamek Międzylesie;Międzylesie;dolnośląskie;Polska;Kompleks zamkowo-pałacowy. Występuje w Twoim pliku.;Plac Wolności 42, 57-530 Międzylesie;50.1481° N, 16.6658° E;https://zamekmiedzylesie.pl/;W remoncie;Tak;Biletowane;1370;3
+16;Zamek Bolczów;Janowice Wielkie;dolnośląskie;Polska;Ruiny skalne. Występuje w Twoim pliku jako Bolczów.;Janowice Wielkie;50.8758° N, 15.9122° E;brak;Trwała ruina;Nie;Wstęp wolny;1375;4
+17;Zamek w Ząbkowicach Śląskich;Ząbkowice Śląskie;dolnośląskie;Polska;Renesansowe ruiny. Występuje w Twoim pliku.;Krzywa 1, 57-200 Ząbkowice Śląskie;50.5897° N, 16.8094° E;http://zamek.zabkowiceslaskie.pl/;Trwała ruina;Nie;Biletowane;XIV w.;4
+18;Zamek Piastowski;Legnica;dolnośląskie;Polska;Jeden z najstarszych. Występuje w Twoim pliku.;plac Zamkowy 1, 59-220 Legnica;51.2100° N, 16.1600° E;brak;Dobry;Nie;Częściowo dostępny;1149;3
+19;Wieża w Siedlęcinie;Siedlęcin;dolnośląskie;Polska;Wieża mieszkalna z freskami. Występuje w Twoim pliku.;Długa 21, 58-508 Siedlęcin;50.9339° N, 15.6881° E;http://www.wiezasiedlecin.pl/;Bardzo dobry;Nie;Biletowane;1313;5
+20;Zamek w Prochowicach;Prochowice;dolnośląskie;Polska;Zamek nizinny. Występuje w Twoim pliku.;Zamkowa, 59-230 Prochowice;51.2708° N, 16.3639° E;brak;W remoncie;Nie;Niedostępny;1259;3
+21;Zamek Karpniki;Karpniki;dolnośląskie;Polska;Neogotycki zamek z fosą. Występuje w Twoim pliku.;Łąkowa 1, 58-533 Karpniki;50.8436° N, 15.8483° E;https://www.zamekkarpniki.pl/;Bardzo dobry;Tak;Dla gości hotelu;XIV w.;5
+22;Zamek Niesytno;Płonina;dolnośląskie;Polska;Zamek z ośmioboczną wieżą. Występuje w Twoim pliku.;Płonina;50.9022° N, 16.0558° E;brak;Ruina w odbudowie;Nie;Okresowo;XIV w.;3
+23;Zamek Gryf;Proszówka;dolnośląskie;Polska;Rozległe ruiny. Występuje w Twoim pliku.;Proszówka;51.0069° N, 15.4214° E;brak;Ruina;Nie;Okresowo;XIII w.;3
+24;Zamek w Płakowicach;Lwówek Śląski;dolnośląskie;Polska;Renesansowy pałac-zamek. Występuje w Twoim pliku jako Płakowice.;Płakowice, 59-600 Lwówek Śląski;51.1086° N, 15.6025° E;brak;Dobry;Nie;Z zewnątrz;1550;3
+25;Zamek w Gorzanowie;Gorzanów;dolnośląskie;Polska;Kompleks pałacowo-zamkowy. Występuje w Twoim pliku.;Podzamcze 8, 57-521 Gorzanów;50.3686° N, 16.5683° E;http://palacgorzanow.pl/;W odbudowie;Tak;Biletowane;1573;4
+26;Zamek Sarny;Ścinawka Górna;dolnośląskie;Polska;Zespół dworsko-pałacowy. Występuje w Twoim pliku.;Ścinawka Górna 40e;50.5361° N, 16.4489° E;https://zameksarny.pl/;W odbudowie;Tak;Biletowane;1590;5
+27;Zamek Kapitanowo;Ścinawka Średnia;dolnośląskie;Polska;Gotycki dwór obronny. Występuje w Twoim pliku.;Ścinawka Średnia;50.5186° N, 16.4883° E;brak;Dobry;Nie;Okresowo;XIV w.;4
+28;Zamek Książąt Głogowskich;Głogów;dolnośląskie;Polska;Siedziba Muzeum. Występuje w Twoim pliku.;Bramna 1, 67-200 Głogów;51.6669° N, 16.0911° E;http://muzeum.glogow.pl/;Bardzo dobry;Nie;Biletowane;XIII w.;4
+29;Zamek w Brzegu Dolnym;Brzeg Dolny;dolnośląskie;Polska;Pałac w miejscu zamku. Występuje w Twoim pliku.;Brzeg Dolny;51.2589° N, 16.7178° E;brak;Dobry;Nie;Z zewnątrz;XVII w.;3
+30;Zamek w Chocianowie;Chocianów;dolnośląskie;Polska;Barokowy pałac na zrębach zamku. Występuje w Twoim pliku.;Chocianów;51.4161° N, 15.9033° E;brak;Ruina w odbudowie;Nie;Niedostępny;XIII w.;2
+31;Zamek Rajsko;Olszyna;dolnośląskie;Polska;Zrekonstruowany zamek nad jeziorem. Występuje w Twoim pliku.;Bożkowice 1, 59-830 Olszyna;51.0267° N, 15.3236° E;https://zamek-rajsko.pl/;Bardzo dobry;Tak;Dla gości;XIII w.;4
+32;Ruiny Stary Książ;Wałbrzych;dolnośląskie;Polska;Ruiny niedaleko Książa. Występuje w Twoim pliku.;Wałbrzych;50.8353° N, 16.3075° E;brak;Trwała ruina;Nie;Wstęp wolny;1794;4
+33;Zamek Rogowiec;Głuszyca;dolnośląskie;Polska;Najwyżej położony zamek. Występuje w Twoim pliku.;Gomólnik Mały;50.6789° N, 16.3150° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIII w.;3
+34;Zamek Radosno;Sokołowsko;dolnośląskie;Polska;Ruiny wieży. Występuje w Twoim pliku.;Sokołowsko;50.6869° N, 16.2483° E;brak;Ruina;Nie;Wstęp wolny;XIII w.;3
+35;Zamek w Domanicach;Domanice;dolnośląskie;Polska;Zamek na wodzie. Występuje w Twoim pliku.;Domanice 54;50.9667° N, 16.5833° E;brak;W remoncie;Nie;Niedostępny;XVI w.;3
+36;Zamek w Bagieńcu;Bagieniec;dolnośląskie;Polska;Dwór obronny. Występuje w Twoim pliku.;Bagieniec;50.9069° N, 16.4800° E;brak;W remoncie;Nie;Z zewnątrz;XVI w.;3
+37;Zamek w Pastuchowie;Pastuchów;dolnośląskie;Polska;Wieża mieszkalna. Występuje w Twoim pliku.;Pastuchów;50.9333° N, 16.4167° E;brak;Zły;Nie;Z zewnątrz;XIV w.;2
+38;Zamek w Pankowie;Panków;dolnośląskie;Polska;Ruiny dworu obronnego. Występuje w Twoim pliku.;Panków;50.8833° N, 16.5333° E;brak;Ruina;Nie;Z zewnątrz;XV w.;2
+39;Zamek w Rybnicy;Rybnica;dolnośląskie;Polska;Ruiny zamku. Występuje w Twoim pliku.;Rybnica;50.9167° N, 15.7000° E;brak;Ruina;Nie;Wstęp wolny;XIV w.;2
+40;Zamek Szczerba;Gniewoszów;dolnośląskie;Polska;Ruiny w górach. Występuje w Twoim pliku.;Gniewoszów;50.2167° N, 16.5833° E;brak;Ruina;Nie;Wstęp wolny;XIV w.;3
+41;Zamek Homole;Duszniki-Zdrój;dolnośląskie;Polska;Ruiny na górze Gomoła. Występuje w Twoim pliku.;Duszniki;50.3833° N, 16.3667° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIII w.;2
+42;Zamek Karpień;Lądek-Zdrój;dolnośląskie;Polska;Ruiny w górach. Występuje w Twoim pliku.;Lądek-Zdrój;50.3333° N, 16.9167° E;brak;Ruina;Nie;Wstęp wolny;XIII w.;2
+43;Zamek w Ratnie Dolnym;Ratno Dolne;dolnośląskie;Polska;Renesansowy zamek po pożarze. Występuje w Twoim pliku.;Ratno Dolne;50.5000° N, 16.4500° E;brak;Ruina;Nie;Z zewnątrz;XV w.;2
+44;Zamek Podskale;Rząśnik;dolnośląskie;Polska;Ruiny na skale. Występuje w Twoim pliku.;Rząśnik;51.0167° N, 15.7833° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIII w.;2
+45;Zamek w Witostowicach;Witostowice;dolnośląskie;Polska;Zamek na wodzie. Występuje w Twoim pliku.;Witostowice;50.5833° N, 17.0333° E;brak;Dobry;Nie;Niedostępny;XIV w.;3
+46;Zamek w Czerninie;Czernina;dolnośląskie;Polska;Ruiny pałacu/zamku. Występuje w Twoim pliku.;Czernina;51.7167° N, 16.6167° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+47;Zamek w Lipie;Lipa;dolnośląskie;Polska;Ruiny zamku gotyckiego. Występuje w Twoim pliku.;Lipa;50.9500° N, 16.0333° E;brak;Ruina;Nie;Z zewnątrz;XIV w.;2
+48;Zamek Owiesno;Owiesno;dolnośląskie;Polska;Ruiny zamku templariuszy (wg legendy). Występuje w Twoim pliku.;Owiesno;50.6333° N, 16.6833° E;brak;Ruina;Nie;Z zewnątrz;XIV w.;2
+49;Zamek Gościszów;Gościszów;dolnośląskie;Polska;Ruiny zamku wodnego. Występuje w Twoim pliku.;Gościszów;51.2000° N, 15.4667° E;brak;Ruina;Nie;Z zewnątrz;XIII w.;2
+50;Zamek w Roztoce;Roztoka;dolnośląskie;Polska;Zamek przebudowany na pałac. Występuje w Twoim pliku.;Roztoka;50.9667° N, 16.2333° E;brak;Dobry;Nie;Okresowo;XVI w.;3
+lp;nazwa;miasto;województwo;kraj;komentarz;adres;współrzędne;strona internetowa;aktualny stan;czy hotel?;bilety/zwiedzanie;rok budowy;ocena
+51;Zamek w Świeciu;Świecie;dolnośląskie;Polska;Kamienny zamek księcia świdnicko-jaworskiego. Obecnie w rękach prywatnych, udostępniany.;Świecie 58, 59-820 Leśna;50.9833° N, 15.2833° E;https://zamekswecie.pl/;Ruina zabezpieczona;Nie;Biletowane;XIV w.;3
+52;Zamek w Goli Dzierżoniowskiej;Gola Dzierżoniowska;dolnośląskie;Polska;Wspaniale odrestaurowany renesansowy zamek (Uroczysko Siedmiu Stawów).;Gola Dzierżoniowska 21;50.7069° N, 16.7600° E;https://uroczysko7stawow.pl/;Bardzo dobry;Tak;Dla gości/Spacer;1580;5
+53;Zamek w Chobieni;Chobienia;dolnośląskie;Polska;Renesansowy zamek nad Odrą. W trakcie powolnej renowacji, miejsce imprez historycznych.;Chobienia, 59-305 Rudna;51.5417° N, 16.4500° E;brak;W remoncie/Zły;Nie;Okresowo;XVI w.;3
+54;Ruiny Zamku w Kłaczynie;Kłaczyna;dolnośląskie;Polska;Relikty zamku nad rzeką Nysą Szaloną.;Kłaczyna;50.9333° N, 16.1500° E;brak;Śladowa ruina;Nie;Wstęp wolny;XV w.;2
+55;Zamek na Skale (Trzebieszowice);Trzebieszowice;dolnośląskie;Polska;Zamek przebudowany na luksusowy pałac, siedziba hotelu.;Trzebieszowice 151, 57-540 Lądek-Zdrój;50.3500° N, 16.7833° E;https://zamek-na-skale.com.pl/;Bardzo dobry;Tak;Biletowane;XVI w.;4
+56;Zamek w Jelczu-Laskowicach;Jelcz-Laskowice;dolnośląskie;Polska;Ruiny zamku wodnego na wyspie w starorzeczu Odry.;Jelcz-Laskowice (dojście przez park);51.0167° N, 17.3167° E;brak;Ruina;Nie;Z zewnątrz;XIV w.;2
+57;Zamek w Urazie;Uraz;dolnośląskie;Polska;Nietypowy zamek o trójkątnym planie nad Odrą.;Uraz, ul. Zamkowa;51.2500° N, 16.8500° E;brak;Ruina (prywatna);Nie;Z zewnątrz;XIII w.;3
+58;Wieża w Rakowicach Wielkich;Rakowice Wielkie;dolnośląskie;Polska;Jedna z dwóch średniowiecznych wież mieszkalnych w tej wsi.;Rakowice Wielkie;51.1333° N, 15.5667° E;brak;W remoncie;Nie;Z zewnątrz;XV w.;3
+59;Zamek Żmigród;Żmigród;dolnośląskie;Polska;Zabezpieczone ruiny barokowego pałacu/zamku z zachowaną wieżą i oranżerią.;Parkowa 1, 55-140 Żmigród;51.4667° N, 16.9000° E;brak;Trwała ruina/Muzeum;Nie;Biletowane;XVII w.;4
+60;Dwór obronny w Czarne;Czarne;dolnośląskie;Polska;Renesansowy dwór obronny w Jeleniej Górze. Obecnie ośrodek ekologiczny.;Czarne, Jelenia Góra;50.8833° N, 15.7667° E;http://www.dworczarne.pl/;Dobry;Tak (pokoje);Tak;XVI w.;4
+61;Zamek Leśna Skała;Szczytna;dolnośląskie;Polska;Neogotycki zamek wbudowany w skały, niedaleko Dusznik-Zdroju.;Zamkowa 8, 57-330 Szczytna;50.4167° N, 16.4500° E;brak;Dobry (DPS/dostępny);Nie;Biletowane;1831;4
+62;Zamek w Ciepłowodach;Ciepłowody;dolnośląskie;Polska;Zamek rycerski, częściowo zamieszkały, częściowo ruina.;Ciepłowody;50.6667° N, 16.9000° E;brak;Zły;Nie;Z zewnątrz;XIV w.;2
+63;Zamek w Sobótce-Górce;Sobótka;dolnośląskie;Polska;Dawny zamek klasztorny augustianów, obecnie hotel.;Zamkowa 12, 55-050 Sobótka;50.8986° N, 16.7125° E;https://zameksobotka.pl/;Dobry;Tak;Dla gości;XIII w.;4
+64;Zamek w Białym Kościele;Biały Kościół;dolnośląskie;Polska;Ruiny zamku książęcego w dolinie Oławy.;Biały Kościół;50.7833° N, 17.0667° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIII w.;2
+65;Zamek Stoszowice;Stoszowice;dolnośląskie;Polska;Zamek z fosą, zachowane wały i bastiony.;Stoszowice;50.6000° N, 16.7333° E;brak;Dobry (prywatny);Nie;Niedostępny;XIV w.;3
+66;Zamek Szklary;Szklary;dolnośląskie;Polska;Ruiny zamku górujące nad trasą Ząbkowice-Kłodzko.;Szklary;50.6333° N, 16.8167° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIV w.;2
+67;Zamek w Borowej;Borowa;dolnośląskie;Polska;Zamek na wodzie, przebudowany w baroku. Otoczony fosą.;Borowa (gm. Długołęka);51.1833° N, 17.1833° E;brak;W remoncie;Nie;Z zewnątrz;XVI w.;3
+68;Dwór obronny w Witoszowie Dolnym;Witoszów Dolny;dolnośląskie;Polska;Zrujnowany dwór obronny z fosą.;Witoszów Dolny;50.8333° N, 16.4333° E;brak;Ruina;Nie;Z zewnątrz;XV w.;2
+69;Zamek w Osetnie;Osetno;dolnośląskie;Polska;Renesansowy zamek, obecnie opuszczony i niszczejący.;Osetno, pow. górowski;51.7333° N, 16.6333° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+70;Zamek w Krobielowicach;Krobielowice;dolnośląskie;Polska;Dawny klasztor/zamek, przebudowany na pałac. Miejsce śmierci feldmarszałka Blüchera.;Krobielowice, 55-080 Kąty Wrocławskie;51.0167° N, 16.8000° E;https://palackrobielowice.com/;Bardzo dobry;Tak;Dla gości;XVI w.;4
+71;Wieża w Biestrzykowie;Biestrzyków;dolnośląskie;Polska;Średniowieczna wieża mieszkalna.;Biestrzyków 13, 55-010 Święta Katarzyna;51.0500° N, 17.0333° E;brak;Dobry;Nie;Z zewnątrz;XIV w.;3
+72;Zamek w Dziewinie;Dziewin;dolnośląskie;Polska;Renesansowy dwór/zamek.;Dziewin 43, 59-330 Ścinawa;51.3500° N, 16.4833° E;brak;Zły/Opuszczony;Nie;Z zewnątrz;XVI w.;2
+73;Zamek w Luboradzu;Luboradz;dolnośląskie;Polska;Barokowy pałac o cechach obronnych (fosa, most).;Luboradz;51.0667° N, 16.3667° E;brak;Zły (własność prywatna);Nie;Niedostępny;XVI w.;3
+74;Zamek w Miłkowie;Miłków;dolnośląskie;Polska;Pałac powstały na miejscu zamku, zachowane relikty.;Miłków, k. Karpacza;50.8167° N, 15.7667° E;https://palac.milkow.pl/;Bardzo dobry;Tak;Dla gości;XVII w.;4
+75;Zamek w Studniskach Dolnych;Studniska Dolne;dolnośląskie;Polska;Renesansowy dwór na wodzie.;Studniska Dolne;51.1000° N, 15.0667° E;brak;W remoncie;Nie;Z zewnątrz;XVI w.;3
+76;Zamek w Radłówce;Radłówka;dolnośląskie;Polska;Ruiny zamku renesansowego.;Radłówka, k. Lwówka Śląskiego;51.1333° N, 15.5500° E;brak;Ruina;Nie;Wstęp wolny;XVI w.;2
+77;Zamek w Skałęgi;Skała;dolnośląskie;Polska;Dwór obronny na skale.;Skała, gm. Lwówek Śląski;51.1500° N, 15.5333° E;brak;Zły;Nie;Niedostępny;XVI w.;2
+78;Zamek w Rybarzowicach;Rybarzowice;dolnośląskie;Polska;Zniszczony pałac/zamek (w dużej mierze rozebrany z powodu kopalni).;Rybarzowice;50.9333° N, 14.9833° E;brak;Ruina;Nie;Z zewnątrz;XVII w.;1
+79;Wieża w Żelaźnie;Żelazno;dolnośląskie;Polska;Gotycka wieża mieszkalna w kompleksie pałacowym.;Żelazno;50.3833° N, 16.6667° E;brak;Dobry;Nie;Z zewnątrz;XV w.;3
+80;Zamek w Warmątowicach;Warmątowice Sienkiewiczowskie;dolnośląskie;Polska;Zamek na wodzie, obecnie muzeum i hotel.;Warmątowice Sienkiewiczowskie;51.1500° N, 16.1833° E;http://www.palac-warmatowice.pl/;Bardzo dobry;Tak;Umówione grupy;XVII w.;4
+81;Zamek w Kraskowie;Krasków;dolnośląskie;Polska;Pałac (dawniej zamek wodny) w parku krajobrazowym.;Krasków 12, 58-124 Marcinowice;50.9167° N, 16.5333° E;https://www.kraskow.pl/;Bardzo dobry;Tak;Dla gości;XIV w.;4
+82;Zamek w Bronzowie;Dobromierz;dolnośląskie;Polska;Śladowe ruiny zamku.;Bronzów (wzgórze);50.9167° N, 16.2333° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIII w.;1
+83;Zamek w Bobolicach (Ząbkowice);Bobolice;dolnośląskie;Polska;Renesansowy pałac-zamek.;Bobolice, k. Ząbkowic;50.6000° N, 16.8333° E;brak;Dobry;Nie;Sanktuarium;XVII w.;3
+84;Zamek w Rudnej;Rudna;dolnośląskie;Polska;Ruiny pałacu/zamku.;Rudna;51.5167° N, 16.2667° E;brak;Ruina;Nie;Z zewnątrz;XVII w.;2
+85;Zamek w Pruszowicach;Pruszowice;dolnośląskie;Polska;Pozostałości zamku (kopiec, fosa).;Pruszowice;51.1833° N, 17.1167° E;brak;Zanikuły;Nie;Teren dostępny;XIII w.;1
+86;Wieża w Starej Łomnicy;Stara Łomnica;dolnośląskie;Polska;Średniowieczna wieża rycerska.;Stara Łomnica;50.3667° N, 16.5500° E;brak;Dobry;Nie;Z zewnątrz;XIV w.;3
+87;Zamek w Wojcieszowie;Wojcieszów;dolnośląskie;Polska;Jeden z kilku pałaców/zamków w tej długiej wsi.;Wojcieszów Górny;50.9500° N, 15.9167° E;brak;Zły;Nie;Z zewnątrz;XVI w.;2
+88;Zamek w Biedrzychowicach;Biedrzychowice;dolnośląskie;Polska;Barokowy pałac na zrębach zamku.;Biedrzychowice;51.0000° N, 15.3667° E;brak;Dobry (szkoła);Nie;Z zewnątrz;XVI w.;3
+89;Zamek w Dalkowie;Dalków;dolnośląskie;Polska;Pałac otoczony fosą.;Dalków;51.6833° N, 15.9000° E;brak;W remoncie;Nie;Ogród dendrologiczny;XVI w.;3
+90;Zamek w Siedlisku;Siedlisko;dolnośląskie;Polska;Znany Zamek Carolath - ruiny nad Odrą (blisko granicy woj. lubuskiego, ale historycznie Śląsk).;Siedlisko;51.7667° N, 15.9833° E;brak;Ruina;Nie;Wstęp wolny;XVI w.;4
+91;Zamek w Pielaszkowicach;Pielaszkowice;dolnośląskie;Polska;Zamek/dwór, miejsce urodzenia dowódcy "Czarnej Brygady".;Pielaszkowice;51.0500° N, 16.5167° E;brak;Zły;Nie;Niedostępny;XVI w.;2
+92;Zamek w Mrowinach;Mrowiny;dolnośląskie;Polska;Pałac z wieżą.;Mrowiny;50.9500° N, 16.5167° E;brak;W remoncie (prywatny);Nie;Z zewnątrz;XVII w.;3
+93;Zamek w Wierzbnej;Wierzbna;dolnośląskie;Polska;Dawny przeorat cystersów o charakterze obronnym.;Wierzbna;50.9000° N, 16.4500° E;brak;Ruina zabezpieczona;Nie;Z zewnątrz;XIII w.;3
+94;Zamek w Piotrowicach Świdnickich;Piotrowice Świdnickie;dolnośląskie;Polska;Dwór obronny z fosą.;Piotrowice Świdnickie;50.9167° N, 16.5000° E;brak;W remoncie (Muzeum Rolnictwa);Nie;Okresowo;XVI w.;3
+95;Zamek w Kliczkowie Małym;Kliczków Mały;dolnośląskie;Polska;Ruina dworu.;Kliczków Mały;51.3500° N, 15.4667° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+96;Zamek w Skale (Lwówek);Skała;dolnośląskie;Polska;Pałac na skale.;Skała;51.1500° N, 15.5333° E;brak;Zły;Nie;Niedostępny;XVI w.;2
+97;Zamek w Brunowie;Brunów;dolnośląskie;Polska;Pałac powstały z zamku.;Brunów;51.1500° N, 15.5667° E;https://brunow.pl/;Bardzo dobry;Tak;Dla gości;XV w.;4
+98;Zamek w Gościszowie;Gościszów;dolnośląskie;Polska;Ruiny zamku.;Gościszów;51.2000° N, 15.4667° E;brak;Ruina;Nie;Z zewnątrz;XIII w.;3
+99;Zamek w Wiśniowej;Wiśniowa;dolnośląskie;Polska;Pałac renesansowy.;Wiśniowa;50.8333° N, 16.5167° E;brak;W remoncie;Nie;Z zewnątrz;XVI w.;3
+100;Zamek w Kamieńcu Ząbkowickim;Kamieniec Ząbkowicki;dolnośląskie;Polska;Monumentalny pałac neogotycki Marianny Orańskiej (często nazywany Zamkiem).;Zamkowa 9, Kamieniec Ząbkowicki;50.5167° N, 16.8833° E;https://palacmarianny.com.pl/;W odbudowie;Tak;Biletowane;1838;5
+lp;nazwa;miasto;województwo;kraj;komentarz;adres;współrzędne;strona internetowa;aktualny stan;czy hotel?;bilety/zwiedzanie;rok budowy;ocena
+101;Zamek Piastowski w Jaworze;Jawor;dolnośląskie;Polska;Siedziba książąt świdnicko-jaworskich, obecnie więzienie/muzeum.;Zamkowa 1, 59-400 Jawor;51.0500° N, 16.1833° E;http://www.muzeumjawor.pl/;Dobry;Nie;Biletowane;XIII w.;4
+102;Zamek w Oławie;Oława;dolnośląskie;Polska;Renesansowy zamek Sobieskich, obecnie Urząd Miejski.;plac Zamkowy 15, 55-200 Oława;50.9333° N, 17.3000° E;brak;Dobry;Nie;Z zewnątrz;XIV w.;3
+103;Zamek w Lubinie;Lubin;dolnośląskie;Polska;Pozostałości zamku (Kaplica Zamkowa) na Wzgórzu Zamkowym.;Mikołaja Pruzi 7, 59-300 Lubin;51.4000° N, 16.2000° E;brak;Dobry (kaplica);Nie;Biletowane;XIV w.;3
+104;Zamek w Górze;Góra;dolnośląskie;Polska;Relikty zamku książąt głogowskich wchłonięte przez zabudowę.;Góra;51.6667° N, 16.5333° E;brak;Śladowa ruina;Nie;Z zewnątrz;XIV w.;2
+105;Zamek w Wąsoczu;Wąsocz;dolnośląskie;Polska;Zamek przebudowany na pałac, otoczony fosą.;Zamkowa, 56-210 Wąsocz;51.5667° N, 16.6833° E;brak;Zły;Nie;Niedostępny;XIV w.;2
+106;Zamek w Miliczu;Milicz;dolnośląskie;Polska;Ruiny zamku książęcego w parku pałacowym.;Parkowa, 56-300 Milicz;51.5333° N, 17.2833° E;brak;Ruina;Nie;Wstęp wolny;XIV w.;3
+107;Zamek w Bierutowie;Bierutów;dolnośląskie;Polska;Wieża zamkowa stanowiąca pozostałość dawnego zamku.;Bierutów;51.1333° N, 17.5500° E;brak;Dobry (wieża);Nie;Biletowane;XIV w.;3
+108;Zamek w Dobroszycach;Dobroszyce;dolnośląskie;Polska;Renesansowy zamek o charakterze rezydencjonalnym.;Dobroszyce;51.2667° N, 17.3500° E;brak;W remoncie;Nie;Okresowo;XVI w.;3
+109;Zamek w Jędrzychowie;Jędrzychów;dolnośląskie;Polska;Ruiny renesansowego dworu obronnego/zamku.;Jędrzychów;51.5500° N, 15.8667° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+110;Zamek w Jędrzychowicach;Jędrzychowice;dolnośląskie;Polska;Ruiny zamku (Czerwony Dwór).;Jędrzychowice;51.1833° N, 15.0167° E;brak;Ruina;Nie;Z zewnątrz;XIV w.;2
+111;Zamek Konradów;Grzędy;dolnośląskie;Polska;Ruiny zamku w lesie (zwany Zamkiem Grzędy).;Grzędy (Czarny Bór);50.7833° N, 16.1667° E;brak;Ruina;Nie;Wstęp wolny;XIII w.;2
+112;Zamek w Bardzie;Bardo;dolnośląskie;Polska;Średniowieczne fundamenty i resztki murów na zboczu góry.;Bardo (Kalwaria);50.5000° N, 16.7333° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIV w.;2
+113;Zamek w Nowej Rudzie;Nowa Ruda;dolnośląskie;Polska;Barokowa rezydencja na miejscu zamku, nad rzeką.;Piłsudskiego 20, Nowa Ruda;50.5833° N, 16.5000° E;brak;Dobry (prywatny);Nie;Z zewnątrz;XIV w.;3
+114;Zamek w Niemczy;Niemcza;dolnośląskie;Polska;Zamek biskupi przebudowany, zachowane mury.;Niemcza;50.7167° N, 16.8333° E;brak;Dobry (przemysłowy);Nie;Niedostępny;XIV w.;2
+115;Zamek Wielisław;Sędziszowa;dolnośląskie;Polska;Relikty zamku na szczycie góry Wielisławka.;Sędziszowa;51.0500° N, 15.8667° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIII w.;2
+116;Zamek w Rokitnicy;Rokitnica;dolnośląskie;Polska;Ruiny zamku.;Rokitnica, k. Złotoryi;51.1333° N, 15.9833° E;brak;Ruina;Nie;Wstęp wolny;XIII w.;2
+117;Zamek w Maciejowej;Jelenia Góra;dolnośląskie;Polska;Ruina wieży/zamku w dzielnicy Maciejowa.;Maciejowa;50.9167° N, 15.8333° E;brak;Śladowa ruina;Nie;Z zewnątrz;XIV w.;1
+118;Zamek w Starej Kamienicy;Stara Kamienica;dolnośląskie;Polska;Ruiny zamku rycerskiego.;Stara Kamienica;50.9167° N, 15.5667° E;brak;Ruina;Nie;Wstęp wolny;XVI w.;2
+119;Zamek w Trzebieniu;Trzebień;dolnośląskie;Polska;Zniszczony pałac/zamek.;Trzebień;51.3833° N, 15.6167° E;brak;Ruina;Nie;Z zewnątrz;XVII w.;2
+120;Zamek w Warcie Bolesławieckiej;Warta Bolesławiecka;dolnośląskie;Polska;Ruiny dworu o cechach obronnych.;Warta Bolesławiecka;51.2500° N, 15.5500° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+121;Zamek w Trzcińcu;Trzciniec;dolnośląskie;Polska;Ruiny renesansowego dworu na wodzie.;Trzciniec;50.9333° N, 14.9000° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+122;Zamek w Mściszowie;Mściszów;dolnośląskie;Polska;Ruiny dworu/zamku.;Mściszów;51.0500° N, 16.3500° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+123;Zamek w Rząsinach;Rząsiny;dolnośląskie;Polska;Ruiny zamku Podskale (duplikat nazwy, ale inna lokalizacja w pliku).;Rząsiny;51.1000° N, 15.5833° E;brak;Ruina;Nie;Wstęp wolny;XIII w.;2
+124;Zamek w Czernej;Czerna;dolnośląskie;Polska;Zamek renesansowy nad Odrą.;Czerna;51.7000° N, 16.3167° E;brak;W remoncie;Nie;Z zewnątrz;XVI w.;3
+125;Zamek w Jakubowie;Jakubów;dolnośląskie;Polska;Pałac neogotycki w miejscu zamku.;Jakubów;51.7167° N, 16.0333° E;brak;Dobry;Nie;Z zewnątrz;XVI w.;3
+126;Zamek w Modłej;Modła;dolnośląskie;Polska;Ruiny zamku.;Modła;51.3167° N, 15.8667° E;brak;Ruina;Nie;Z zewnątrz;XIV w.;2
+127;Zamek w Chocianowcu;Chocianowiec;dolnośląskie;Polska;Ruiny pałacu na wodzie.;Chocianowiec;51.3833° N, 15.8667° E;brak;Ruina;Nie;Z zewnątrz;XVII w.;2
+128;Zamek w Radziechowie;Radziechów;dolnośląskie;Polska;Dwór obronny.;Radziechów;51.1333° N, 15.8333° E;brak;Zły;Nie;Niedostępny;XVI w.;2
+129;Zamek w Siedmicy;Siedmica;dolnośląskie;Polska;Relikty zamku.;Siedmica;51.0500° N, 16.0833° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIV w.;1
+130;Pałac w Bobrowie;Wojanów-Bobrów;dolnośląskie;Polska;Obiekt pałacowo-zamkowy, malownicze ruiny/odbudowa.;Bobrów;50.8667° N, 15.8500° E;brak;Zabezpieczony;Nie;Z zewnątrz;XVII w.;4
+131;Zamek w Starej Kraśnicy;Stara Kraśnica;dolnośląskie;Polska;Ruiny dworu.;Stara Kraśnica;50.9167° N, 15.9167° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+132;Zamek Koziniec;Koziniec;dolnośląskie;Polska;Ruiny zamku nad rzeką Nysą Kłodzką.;Koziniec;50.5333° N, 17.0667° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIV w.;2
+133;Pałac w Strudze;Struga;dolnośląskie;Polska;Pałac renesansowy z zachowanymi elementami obronnymi.;Struga;50.8167° N, 16.2167° E;http://palacstruga.pl/;W remoncie;Tak;Biletowane;XVI w.;4
+134;Zamek w Zębowicach;Zębowice;dolnośląskie;Polska;Dwór obronny.;Zębowice;51.0500° N, 16.3333° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+135;Dwór w Ludowie Śląskim;Ludów Śląski;dolnośląskie;Polska;Dwór na wodzie, w Twoim pliku jako "Ludowe".;Ludów Śląski;50.8167° N, 17.0500° E;brak;Ruina;Nie;Z zewnątrz;XVI w.;2
+136;Pałac w Stolcu;Stolec;dolnośląskie;Polska;Ruina pałacu powstałego na zamku.;Stolec;50.5833° N, 16.8833° E;brak;Ruina;Nie;Z zewnątrz;XVIII w.;3
+137;Zamek w Rudnicy;Rudnica;dolnośląskie;Polska;Dwór obronny/pałac.;Rudnica;50.5667° N, 16.7500° E;brak;Zły;Nie;Niedostępny;XVI w.;2
+138;Zamek w Pieszycach;Pieszyce;dolnośląskie;Polska;Monumentalny pałac (zwany Wersalem Śląskim), posiadał cechy obronne.;Zamkowa, Pieszyce;50.7167° N, 16.5833° E;https://zamekpieszyce.pl/;W remoncie;Tak;Biletowane;XVII w.;5
+139;Zamek w Kątkach;Kątki;dolnośląskie;Polska;Relikty zamku.;Kątki;50.8333° N, 16.6333° E;brak;Śladowa ruina;Nie;Wstęp wolny;XIV w.;1
+140;Zamek w Rogowie Sobóckim;Rogów Sobócki;dolnośląskie;Polska;Dwór renesansowy z fortyfikacjami.;Rogów Sobócki;50.9167° N, 16.7667° E;brak;W remoncie;Nie;Niedostępny;XVI w.;3
+141;Zamek w Słupicach;Słupice;dolnośląskie;Polska;Dwór obronny.;Słupice;50.8167° N, 16.8333° E;brak;Zły;Nie;Z zewnątrz;XVI w.;2
+142;Zamek w Wilkowie Wielkim;Wilków Wielki;dolnośląskie;Polska;Zamek nizinny/dwór obronny.;Wilków Wielki;50.7667° N, 16.8500° E;brak;Zły;Nie;Z zewnątrz;XIV w.;3
+143;Zamek w Oleśnicy Małej;Oleśnica Mała;dolnośląskie;Polska;Pałac w dawnej komandorii templariuszy.;Oleśnica Mała;50.8500° N, 17.2833° E;brak;Dobry (prywatny);Nie;Niedostępny;XIII w.;4
+
+
+
+
+
+
+
+
+
+

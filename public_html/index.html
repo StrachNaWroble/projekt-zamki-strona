@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zamki - Wielkie Wyprawy</title>
+    <meta name="description" content="Interaktywna mapa i przewodnik po zamkach. Odkryj historię regionu.">
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="logo_pl_ang_bez_tla.png" alt="Zamki WW Logo" class="nav-logo" height="50">
+                Zamki <span class="highlight">WW</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#" data-action="reset">Strona Główna</a></li>
+                <li><a href="#" data-action="blog">Blog</a></li>
+                <li><a href="#map-section">Mapa</a></li>
+                <li><a href="https://www.facebook.com/zamkimojewyprawy" target="_blank"><i class="fab fa-facebook"></i>
+                        Facebook</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Odkryj Zapomniane Historie</h1>
+            <p class="hero-subtitle">Podróżuj po najpiękniejszych zamkach i pałacach.</p>
+            <button class="btn btn-primary"
+                onclick="document.getElementById('map-section').scrollIntoView({behavior: 'smooth'})">Rozpocznij
+                Wyprawę</button>
+        </div>
+    </header>
+
+    <div id="app-view">
+        <div class="container">
+            <!-- Breadcrumbs Navigation -->
+            <div id="breadcrumbs" class="breadcrumbs">
+                <span class="crumb active" data-level="root">Świat</span>
+            </div>
+
+            <!-- Filter/Search Bar (Optional future) -->
+            <div class="controls-bar">
+                <h2 id="current-view-title">Wszystkie Zamki</h2>
+                <div class="stats-badge" id="castles-count">0 obiektów</div>
+            </div>
+        </div>
+
+        <!-- Main Content Grid -->
+        <section id="map-section" class="main-section container">
+            <div class="map-container card">
+                <div id="map"></div>
+            </div>
+
+            <div class="castles-list-container">
+                <div id="castles-list" class="castles-grid">
+                    <!-- Castle Cards will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Castle Detail Section (Hidden by default) -->
+        <section id="castle-detail-section" class="container" style="display: none; padding-top: 20px;">
+            <button class="btn btn-secondary" onclick="renderRoot()" style="margin-bottom: 20px;">
+                <i class="fa-solid fa-arrow-left"></i> Powrót do mapy
+            </button>
+
+            <div class="card detail-card">
+                <div class="detail-header">
+                    <h1 id="detail-title" style="font-size: 2.5rem; margin-bottom: 10px;">Nazwa Zamku</h1>
+                    <div class="detail-meta">
+                        <span id="detail-location"><i class="fa-solid fa-map-marker-alt"></i> Miasto, Region</span>
+                        <span id="detail-status" class="stats-badge" style="margin-left: 15px;">Status</span>
+                    </div>
+                </div>
+
+                <div class="detail-content-grid">
+                    <!-- Left: Description -->
+                    <div class="detail-info">
+                        <h3 style="margin-bottom: 15px; color: var(--accent);">O Miejscu</h3>
+                        <p id="detail-description" style="white-space: pre-line; color: #ccc;">Opis zamku...</p>
+
+                        <div style="margin-top: 30px;">
+                            <a id="detail-wiki-link" href="#" target="_blank" class="btn btn-primary">
+                                <i class="fa-brands fa-wikipedia-w"></i> Zobacz więcej
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Gallery -->
+                    <div class="detail-gallery">
+                        <h3 style="margin-bottom: 15px; color: var(--accent);">Galeria</h3>
+                        <div id="detail-gallery-grid" class="gallery-grid">
+                            <!-- Images injected here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Blog Section -->
+    <section id="blog-section" class="container" style="display: none; padding-top: 40px;">
+        <div id="fb-root"></div>
+        <script async defer crossorigin="anonymous"
+            src="https://connect.facebook.net/pl_PL/sdk.js#xfbml=1&version=v24.0"></script>
+
+        <div class="controls-bar"
+            style="margin-bottom: 40px; border-bottom: none; justify-content: center; text-align: center;">
+            <h2 style="font-size: 2.5rem; text-transform: none;">Ostatnio na Facebooku</h2>
+        </div>
+
+        <div id="posts-list" class="castles-grid">
+            <!-- Blog posts will be injected here -->
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Zamki - Wielkie Wyprawy. Projekt i realizacja: Antigravity.</p>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- App JS -->
+    <script src="app.js?v=2"></script>
+</body>
+
+</html>
